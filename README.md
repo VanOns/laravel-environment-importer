@@ -1,4 +1,4 @@
-<p align="center"><img src="art/social-card.png" alt="Social card of Laravel Environment Importer"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/VanOns/laravel-environment-importer/main/art/social-card.png" alt="Social card of Laravel Environment Importer"></p>
 
 # Laravel Environment Importer
 
@@ -39,11 +39,11 @@ php artisan environment:import
 
 ## Documentation
 
-Please see the [documentation](docs/README.md) for detailed information about installation and usage.
+Please see the [documentation](https://github.com/VanOns/laravel-environment-importer/tree/main/docs) for detailed information about installation and usage.
 
 ## Contributing
 
-Please see [Contributing](CONTRIBUTING.md) for more information about how you can contribute.
+Please see [Contributing](https://github.com/VanOns/laravel-environment-importer/blob/main/CONTRIBUTING.md) for more information about how you can contribute.
 
 ## Testing
 
@@ -53,25 +53,25 @@ composer test
 
 ## Changelog
 
-Please see [Changelog](CHANGELOG.md) for more information about what has changed recently.
+Please see [Changelog](https://github.com/VanOns/laravel-environment-importer/blob/main/CHANGELOG.md) for more information about what has changed recently.
 
 ## Upgrading
 
-Please see [Upgrading](UPGRADING.md) for more information about how to upgrade.
+Please see [Upgrading](https://github.com/VanOns/laravel-environment-importer/blob/main/UPGRADING.md) for more information about how to upgrade.
 
 ## Security
 
-Please see [Security](SECURITY.md) for more information about how we deal with security.
+Please see [Security](https://github.com/VanOns/laravel-environment-importer/blob/main/SECURITY.md) for more information about how we deal with security.
 
 ## Credits
 
 We would like to thank the following contributors for their contributions to this project:
 
-- [All contributors](../../contributors)
+- [All contributors](https://github.com/VanOns/laravel-environment-importer/graphs/contributors)
 
 ## License
 
-The scripts and documentation in this project are released under the [MIT License](LICENSE.md).
+The scripts and documentation in this project are released under the [MIT License](https://github.com/VanOns/laravel-environment-importer/blob/main/LICENSE.md).
 
 ---
 
